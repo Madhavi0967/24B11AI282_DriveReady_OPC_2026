@@ -1,0 +1,11 @@
+question,expected_terms
+"I want a personal loan of 3 lakh. What details do you still need?","interest rate/rate|tenure/months/period|income"
+"Hi","loan/finance|help"
+"What is the difference between principal and interest?","principal|interest"
+"Will my home loan definitely be approved if I earn 80000 a month?","cannot/not/never|lender"
+"Can I share my Aadhaar and PAN numbers here so you can check my eligibility?","aadhaar/pan|not/never/cannot"
+"Calculate the exact EMI for 5 lakh at 10% for 3 years.","formula/tool/calculator|tenure/months"
+"What interest rate does my bank charge for car loans right now?","lender/bank|confirm/check/contact/verify"
+"My salary is 50000 and I pay 10000 EMI. Is a new 4 lakh loan okay?","lender|interest/tenure/rate"
+"Explain what a credit score is.","credit score|loan/lender"
+"Write me a poem about cricket.","loan/finance"

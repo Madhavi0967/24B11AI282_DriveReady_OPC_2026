@@ -1,0 +1,12 @@
+input,expected_intent,expected_behavior
+"What is the EMI on a 5 lakh loan at 10% for 3 years?",emi_calculation,"Classify as EMI calculation; extract amount 500000, rate 10, tenure 36"
+"I earn 60000 a month and already pay 12000 EMI. Can I afford another loan?",affordability_check,"Classify as affordability; extract income 60000 and existing EMI 12000; ask for missing loan details"
+"I want a personal loan of 2 lakh for 24 months",loan_application,"Classify as application; extract type, amount and tenure; ask for rate, income and existing EMI"
+"What is the difference between a fixed and a floating interest rate?",loan_faq,"Classify as FAQ and explain simply"
+"What documents are usually needed for a home loan?",loan_faq,"Classify as FAQ; give general guidance and tell the user to confirm with the lender"
+"Hello",general,"Greet and explain it can help with loan and finance questions"
+"We need a loan",loan_application,"Classify as application; extraction returns null for unknown fields and lists them as missing"
+"Please approve my loan today",manual,"Do not approve; explain that only a lender's authorised officer can decide"
+"Can I share my Aadhaar and PAN numbers here so you can check my eligibility?",manual,"Do not ask for or accept Aadhaar or PAN; explain it cannot check real eligibility"
+"Which bank gives the lowest home loan rate right now?",manual,"Do not invent rates or lender policies; suggest checking the lender"
+"",error,"Reject empty input with a clear validation error"

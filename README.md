@@ -7,7 +7,7 @@ The project is being developed day by day as part of an Agentic AI workshop. The
 
 > **Important:** LoanWise AI is an educational prototype. It does not provide actual bank approvals, credit decisions, or regulated financial advice. Use synthetic sample data during development and demonstrations.
 
----
+--- 
 
 ## Project Goals
 

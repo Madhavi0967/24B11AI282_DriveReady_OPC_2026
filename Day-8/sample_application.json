@@ -1,0 +1,11 @@
+{
+  "applicant_name": "Sample Customer",
+  "loan_type": "personal",
+  "loan_amount": 500000,
+  "monthly_income": 60000,
+  "monthly_expenses": 20000,
+  "existing_emi": 5000,
+  "annual_interest_rate": 12,
+  "tenure_months": 36,
+  "note": "Synthetic sample data only"
+}

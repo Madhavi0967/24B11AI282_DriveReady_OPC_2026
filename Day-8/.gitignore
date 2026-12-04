@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+loanwise_day8.log

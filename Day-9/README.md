@@ -45,3 +45,34 @@ LoanWise AI and receive loan and financial assistance.
 
 ## Status
 Day 9 – Documentation and chatbot integration preparation.
+
+
+## Implementation Status
+
+- [x] Created Telegram bot using BotFather.
+- [x] Configured Telegram Bot API.
+- [x] Installed Python dependencies.
+- [x] Integrated EMI calculator.
+- [x] Configured Groq API.
+- [x] Successfully executed Telegram chatbot.
+- [x] Tested bot commands.
+
+## Telegram Bot
+
+Bot Name: LoanWise AI
+
+Bot Username: @LoanWiseAI_Assistant_Bot
+
+Bot Link:
+https://t.me/LoanWiseAI_Assistant_Bot
+
+## Testing
+
+- /start - Welcome message
+- /help - Help instructions
+- /emi - EMI calculation
+
+## Result
+
+Successfully developed and executed the
+LoanWise AI Telegram chatbot.
